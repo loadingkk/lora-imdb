@@ -2,10 +2,11 @@
 
 Fine-tune Qwen to classify English movie reviews and measure how LoRA rank and training-set size affect classification performance and GPU memory use.
 
-## Group Members: 
-- Zhangfei Yang
-- Zhihuang Chen (GitHub: zChen-1)
-- Zhentao Fan
+## Group Members
+
+- Zhangfei Yang — GitHub: [zhangfeiy](https://github.com/zhangfeiy)
+- Zhihuang Chen — GitHub: [zChen-1](https://github.com/zChen-1)
+- Zhentao Fan — GitHub: [loadingkk](https://github.com/loadingkk)
 
 
 ## Project overview
@@ -13,7 +14,10 @@ Fine-tune Qwen to classify English movie reviews and measure how LoRA rank and t
 | Component | Details |
 | --- | --- |
 | **Task** | Predict `positive` or `negative` from a movie review. |
-| **Dataset** | [IMDb Large Movie Review Dataset](https://huggingface.co/datasets/stanfordnlp/imdb) |
+| **Dataset** | We use the IMDb Large Movie Review Dataset for binary sentiment classification.
+                - Original source: https://ai.stanford.edu/~amaas/data/sentiment/
+                - Hugging Face: https://huggingface.co/datasets/stanfordnlp/imdb    |
+
 | **Base model** | [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) |
 | **Method** | Train a small adapter while keeping the base model weights frozen. [LoRA paper](https://arxiv.org/abs/2106.09685) |
 | **Research question** | Does increasing the LoRA rank from 4 to 16 help more with 500 or 2,000 labeled reviews? |
