@@ -2,6 +2,12 @@
 
 Fine-tune Qwen to classify English movie reviews and measure how LoRA rank and training-set size affect classification performance and GPU memory use.
 
+## Group Members: 
+- Zhangfei Yang
+- Zhihuang Chen (GitHub: zChen-1)
+- Zhentao Fan
+
+
 ## Project overview
 
 | Component | Details |
